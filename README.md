@@ -2,9 +2,16 @@
 
 [**Download the Windows installer (315 MiB)**](https://github.com/GPnicolett/wc4-remastered-soundtrack/releases/download/v1.0-rc1/WC4-Score-1.0-RC1.exe) · [Release notes and SHA-256 checksum](https://github.com/GPnicolett/wc4-remastered-soundtrack/releases/tag/v1.0-rc1)
 
-An unofficial music replacement for the **Steam 30th Anniversary Edition, Windows Enhanced mode**. Includes 18 stereo recordings at 48 kHz, 24-bit PCM. The game keeps its existing music triggers and uses its original music for unmapped cues. No graphical remaster is required.
+I originally recreated George Oldziey’s score for the *Wing Commander IV Remastered* project. With George’s blessing, I’m also releasing these 18 tracks as a free, standalone patch for the **Steam 30th Anniversary Edition (Windows Enhanced mode)**.
 
-Original score and live orchestral recordings by George Oldziey. Recreations and edits by Greg Nicolett.
+My aim was to preserve the character and orchestration of George’s original score while bringing more detail and depth to the music.
+
+- **Mission 4, Mission 8, Combat 2 and Combat 6** incorporate material from George’s new live orchestral recordings.
+- **Combat 1 and Combat 3** are longer arrangements in which I developed George’s original themes to give extended dogfights more musical variety.
+
+— Greg Nicolett
+
+The patch includes 18 stereo recordings at 48 kHz, 24-bit PCM. It uses the game’s existing music triggers and leaves the original music in place for unmapped cues. No graphical remaster is required.
 
 ## Install
 
