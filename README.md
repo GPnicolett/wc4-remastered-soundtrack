@@ -2,6 +2,8 @@
 
 [**Download the Windows installer (315 MiB)**](https://github.com/GPnicolett/wc4-remastered-soundtrack/releases/download/v1.0-rc1/WC4-Score-1.0-RC1.exe) · [Release notes and SHA-256 checksum](https://github.com/GPnicolett/wc4-remastered-soundtrack/releases/tag/v1.0-rc1)
 
+[**Preview the soundtrack on YouTube**](https://www.youtube.com/playlist?list=PLAxUl5qlDeVc) — Listen to 14 of the patch’s 18 tracks individually or as one continuous compilation.
+
 I originally recreated George Oldziey’s score for the *Wing Commander IV Remastered* project. With George’s blessing, I’m also releasing these 18 tracks as a free, standalone patch for the **Steam 30th Anniversary Edition (Windows Enhanced mode)**.
 
 My aim was to preserve the character and orchestration of George’s original score while bringing more detail and depth to the music.
